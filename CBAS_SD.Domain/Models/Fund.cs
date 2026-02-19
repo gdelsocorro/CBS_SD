@@ -1,0 +1,28 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
+using System.Text;
+using CBAS_SD.Domain.Enums;
+
+namespace CBAS_SD.Domain.Models
+{
+    public class Fund
+    {
+        [Key]
+        public int Id { get; set; }
+
+        [ForeignKey("Member")]
+        public int MemberId { get; set; }
+
+        public FundTypes ContributionType { get; set; } 
+
+        public DateTime ContributionDate { get; set; }
+
+        public decimal Amount { get; set; }
+
+        public Months Month { get; set; }
+
+        public virtual Member Member { get; set; }
+    }
+}

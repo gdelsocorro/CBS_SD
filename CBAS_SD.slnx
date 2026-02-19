@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="CBAS_SD.Domain/CBAS_SD.Domain.csproj" />
+  <Project Path="CBAS_SD.Infrastructure/CBAS_SD.Infrastructure.csproj" />
+  <Project Path="CBAS_SD/CBAS_SD.Shared/CBAS_SD.Shared.csproj" />
+  <Project Path="CBAS_SD/CBAS_SD.Web/CBAS_SD.Web.csproj" />
+  <Project Path="CBAS_SD/CBAS_SD/CBAS_SD.csproj">
+    <Deploy />
+  </Project>
+</Solution>
