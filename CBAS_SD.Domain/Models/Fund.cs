@@ -15,14 +15,15 @@ namespace CBAS_SD.Domain.Models
         [ForeignKey("Member")]
         public int MemberId { get; set; }
 
+        [Column(TypeName = "decimal(18,2)")]
+        public decimal Amount { get; set; }
+
         public FundTypes ContributionType { get; set; } 
 
         public DateTime ContributionDate { get; set; }
 
-        public decimal Amount { get; set; }
-
         public Months Month { get; set; }
 
-        public virtual Member Member { get; set; }
+        public virtual Member Member { get; set; } = default!;
     }
 }

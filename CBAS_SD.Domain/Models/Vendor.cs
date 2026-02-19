@@ -12,7 +12,7 @@ namespace CBAS_SD.Domain.Models
         public int Guid { get; set; }
 
         [Required]
-        public string Name { get; set; }
+        public string Name { get; set; } = string.Empty;
 
         public virtual ICollection<Expense>? Expenses { get; set; }
     }

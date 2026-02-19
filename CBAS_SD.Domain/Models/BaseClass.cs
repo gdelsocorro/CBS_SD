@@ -12,10 +12,12 @@ namespace CBAS_SD.Domain.Models
         public virtual AppUser? CreatedBy { get; set; }
         public DateTime CreatedDate { get; set; } = DateTime.Now;
 
+
         [ForeignKey(nameof(UpdatedById))]
         public string? UpdatedById { get; set; }
         public virtual AppUser? UpdatedBy { get; set; }
         public DateTime UpdatedDate { get; set; }
+
 
         [ForeignKey(nameof(DeletedById))]
         public string? DeletedById { get; set; }
